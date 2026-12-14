@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحميل OneOS 0.5.177 لـ Galaxy A56</title>
+<style>
+  :root{
+    --bg:#0a0b0f;
+    --panel:#12141b;
+    --line:#232733;
+    --text:#eef1f7;
+    --dim:#9aa3b5;
+    --accent:#3ddc84;
+    --accent-2:#0ea5e9;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1000px 600px at 80% -10%, rgba(61,220,132,.14), transparent 60%),
+      radial-gradient(900px 500px at 10% 10%, rgba(14,165,233,.14), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    font-family:"SF Arabic","Noto Kufi Arabic","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    min-height:100vh;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:40px 20px 72px}
+  header{text-align:center;margin-bottom:32px}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:6px 14px;border:1px solid var(--line);border-radius:999px;
+    background:rgba(255,255,255,.03);color:var(--dim);font-size:13px;letter-spacing:.2px;
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+  h1{font-size:clamp(26px,5vw,40px);margin:18px 0 10px;line-height:1.3}
+  h1 span{color:var(--accent)}
+  .sub{color:var(--dim);font-size:15px;margin:0}
+  .card{
+    background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015));
+    border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:24px;
+  }
+  .file{
+    display:flex;gap:16px;align-items:center;flex-wrap:wrap;
+    justify-content:space-between;
+  }
+  .file-name{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:13.5px;color:var(--text);word-break:break-all;
+  }
+  .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;color:var(--dim);font-size:13px}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:rgba(255,255,255,.03)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    background:linear-gradient(180deg,#4ae68f,#2fbe6f);
+    color:#06170e;text-decoration:none;font-weight:800;font-size:17px;
+    padding:16px 26px;border-radius:14px;border:1px solid #59f0a1;
+    box-shadow:0 12px 30px rgba(61,220,132,.28);
+    transition:transform .12s ease, box-shadow .12s ease;
+    margin-top:18px;width:100%;
+  }
+  .btn:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(61,220,132,.36)}
+  .btn:active{transform:translateY(0)}
+  .btn svg{width:22px;height:22px}
+  h2{font-size:18px;margin:0 0 14px}
+  ol{margin:0;padding-inline-start:20px;color:var(--dim)}
+  ol li{margin-bottom:12px}
+  ol li strong{color:var(--text)}
+  .warn{
+    border-color:rgba(255,193,7,.35);
+    background:linear-gradient(180deg, rgba(255,193,7,.09), rgba(255,193,7,.03));
+  }
+  .warn h2{color:#ffd166}
+  .warn ul{margin:0;padding-inline-start:20px;color:var(--dim)}
+  .warn li{margin-bottom:10px}
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:12.5px;background:rgba(255,255,255,.06);border:1px solid var(--line);
+    padding:2px 6px;border-radius:6px;color:#cfe3ff;word-break:break-all;
+  }
+  details{margin-top:10px}
+  summary{cursor:pointer;color:var(--dim);font-size:13.5px}
+  footer{text-align:center;color:#5f697d;font-size:12.5px;margin-top:36px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div class="badge"><span class="dot"></span> ملف جاهز للتحميل</div>
+    <h1>OneOS <span>0.5.177</span><br>لسامسونج Galaxy A56</h1>
+    <p class="sub">نسخة debug مبنية من فرع <code>native-runtime/ikernel-rust</code> — تعمل كمُشغّل/مُثبّت OneOS على الجهاز.</p>
+  </header>
+
+  <section class="card">
+    <div class="file">
+      <div>
+        <div class="file-name">OneOS-oneios-0.5.177-a56-debug.apk</div>
+        <div class="meta">
+          <span class="chip">الحجم: 84 ميجابايت</span>
+          <span class="chip">versionCode 306</span>
+          <span class="chip">Android 12+</span>
+          <span class="chip">SM-A566E (A56)</span>
+        </div>
+      </div>
+    </div>
+
+    <a class="btn" id="dl" href="https://github.com/joyusufx/oneos-a56-apk/releases/download/v0.5.177/OneOS-oneios-0.5.177-a56-debug.apk" download="OneOS-oneios-0.5.177-a56-debug.apk" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
+      تحميل الـ APK
+    </a>
+
+    <details>
+      <summary>بصمة الملف (SHA-256) للتأكد من سلامته</summary>
+      <p style="margin:8px 0 0"><code>76c703968a0dc270a22b65d6f4486407f5dd11091301a75f869a200c0ddd2394</code></p>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2>طريقة التثبيت على A56</h2>
+    <ol>
+      <li><strong>نزّل الملف</strong> من الزر فوق (على الموبايل مباشرة، مش على الكمبيوتر).</li>
+      <li><strong>اسمح بالتحميل</strong> لما المتصفح يسأل، ثم افتح الملف من شريط التنزيلات أو من <code>Downloads</code>.</li>
+      <li><strong>فعّل «تثبيت من مصادر غير معروفة»</strong> للمتصفح: الإعدادات ← التطبيقات ← المتصفح ← تثبيت تطبيقات غير معروفة.</li>
+      <li><strong>احذف نسخة OneOS القديمة أولًا</strong> لو موجودة — النسخة دي موقّعة بمفتاح debug ولن تُحدّث نسخة موقّعة بالمفتاح الرسمي.</li>
+      <li><strong>افتح التطبيق</strong> واختر معالج A56، وسيبقى محرك iKernel ظاهرًا فقط بعد تجهيز الـ runtime.</li>
+    </ol>
+  </section>
+
+  <section class="card warn">
+    <h2>قبل ما تبدأ — اقرأ ده</h2>
+    <ul>
+      <li>الـ APK ده <strong>مُشغّل/مُثبّت OneOS فقط</strong>: مش بيحتوي على محرك iKernel ولا على صورة iOS. الصور والـ runtime تأتي منفصلة (<code>oneios-runtime-*.tar.zst</code>).</li>
+      <li><strong>بورت iKernel لتشغيل iOS 16 على A56 غير جاهز</strong> في الفرع الحالي: الفرع pre-alpha ومضبوط على iOS 27 (XNU 12377 / iPhone18,2)، ومسار GPU على A56 (Xclipse 540) غير مُختبر.</li>
+      <li>أي تشغيل لصورة iOS على الجهاز بيحتاج جهازك نفسه وصورة iOS 16.5 واختبار حقيقي — مش حاجة تتحقق من على الويب.</li>
+      <li>الملف مخصص للتجربة على جهازك؛ خُد نسخة احتياطية من بياناتك قبل أي تثبيت أو تعديل على النظام.</li>
+    </ul>
+  </section>
+
+  <footer>OneOS 0.5.177 · debug build · SM-A566E</footer>
+</main>
+
+
+</body>
+</html>
